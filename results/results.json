@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "telemetry_isolation_forest": {
+    "precision": 0.417,
+    "recall": 0.625,
+    "tn": 1680,
+    "fp": 56,
+    "fn": 24,
+    "tp": 40
+  },
+  "ssh_rules": {
+    "precision": 0.878,
+    "recall": 0.915,
+    "tn": 485,
+    "fp": 6,
+    "fn": 4,
+    "tp": 43
+  },
+  "ssh_logistic_regression": {
+    "precision": 0.9,
+    "recall": 0.957,
+    "tn": 486,
+    "fp": 5,
+    "fn": 2,
+    "tp": 45
+  },
+  "ssh_combined": {
+    "precision": 0.804,
+    "recall": 0.957,
+    "tn": 480,
+    "fp": 11,
+    "fn": 2,
+    "tp": 45
+  },
+  "sizes": {
+    "telemetry_test_rows": 1800,
+    "ssh_test_windows": 538
+  }
+}
